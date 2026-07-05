@@ -1,0 +1,339 @@
+/* ==========================
+   GOOGLE FONT & RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:#fff;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.navbar{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    height:75px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.logo span{
+    color:#ff9800;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#2563eb;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+
+    padding:120px 8%;
+    background:linear-gradient(135deg,#eff6ff,#dbeafe);
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h3{
+    color:#2563eb;
+    font-size:22px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.hero-content h1 span{
+    color:#2563eb;
+}
+
+.hero-content h2{
+    color:#555;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:520px;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.hero-btns{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    background:#2563eb;
+    color:#fff;
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.btn-outline{
+    border:2px solid #2563eb;
+    color:#2563eb;
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn-outline:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* ==========================
+   HERO IMAGE
+========================== */
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:600px;
+    height:400px;
+    border-radius:50%;
+    object-fit:cover;
+
+    border:8px solid white;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#2563eb;
+}
+
+/* ==========================
+   ABOUT
+========================== */
+
+.about p{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    color:#555;
+    font-size:18px;
+}
+
+/* ==========================
+   SKILLS
+========================== */
+
+.skill-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(170px,1fr));
+
+    gap:25px;
+}
+
+.skill-card{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.skill-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#2563eb;
+
+    color:white;
+}
+
+
+
+/* ==========================
+   CONTACT
+========================== */
+
+.contact-box{
+
+    max-width:650px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+.contact-box p{
+
+    margin:15px 0;
+
+    font-size:18px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+}
+
+.hero-content p{
+
+    margin:auto;
+}
+
+.hero-btns{
+
+    justify-content:center;
+}
+
+.navbar{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px 0;
+}
+
+.nav-links{
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+}
+
+.hero-image img{
+
+    width:280px;
+
+    height:280px;
+}
+
+.hero-content h1{
+
+    font-size:42px;
+}
+
+.section-title{
+
+    font-size:30px;
+}
+
+}
